@@ -2,7 +2,7 @@
 
 Zuno is a workspace-based project management app for software development teams. This repository contains its Express and TypeScript API. The React frontend lives in a separate repository.
 
-**This project is still in development.** The backend currently includes a health check, startup configuration, and JSON error handling. Workspace, project, and task features are planned.
+**This project is still in development.** 
 
 ## Run locally
 
